@@ -269,8 +269,8 @@
     let purchaseExecuted = false;
 
     // Detecta qual upsell é esta página
-    const isUpsell2 = document.querySelector('div[data-mndpay-render="019bc01b-cdc6-73c6-9219-a04b8b2090c5"]');
-    const isUpsell3 = document.querySelector('div[data-mndpay-render="019c2131-e728-737a-a2e4-af34fe6fec3c"]');
+    const isUpsell2 = document.querySelector('div[data-mndpay-render="019cc64e-0109-723b-89e3-02b6d7f01079"]');
+    const isUpsell3 = document.querySelector('div[data-mndpay-render="019cc650-04a6-73e4-b162-73bcab4645f5"]');
 
     if (!isUpsell2 && !isUpsell3) {
         console.log('[Stealth] Esta página não é um upsell auto-comprável. Script desativado.');
